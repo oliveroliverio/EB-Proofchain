@@ -1,0 +1,8 @@
+{
+    "name": "eb-proofchain-root",
+    "private": true,
+    "scripts": {
+        "dev": "cd frontend && npm run dev",
+        "test": "cd frontend && npm test"
+    }
+}
