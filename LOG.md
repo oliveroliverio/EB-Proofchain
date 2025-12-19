@@ -24,3 +24,16 @@
 - **Slice 1.5**: Implement 'Check Authenticity' page.
 - **Backend**: Create minimal Express server for proof anchoring.
 
+
+## 2025-12-19: Slice 1.5 Implementation (Authenticity Check)
+
+### Implemented
+- **UI**: Added `AuthenticityPage` to verify file digital custody.
+- **Navigation**: Updated `App.tsx` with toggle between 'Create Proof' and 'Check Authenticity'.
+- **UX**: Added clear copy explaining 'Exact Hash' vs 'Audio Fingerprinting' (Digital Custody).
+- **Dev Tools**: Added simulation button to preview 'Match Found' state.
+
+### Next Steps
+- **Backend**: Implement Express server to actually store and retrieve these proofs (replacing mocks).
+- **Smart Contract**: Implement the on-chain anchoring.
+
